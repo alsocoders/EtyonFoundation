@@ -1,0 +1,144 @@
+/* ==========================================================================
+   ETYON FOUNDATION - SHISH PANEL PARITY DESIGN SYSTEM
+   ========================================================================== */
+
+.panel-app {
+  /* Executive FinTech Palette: Deep Obsidian Slate Sidebar + Crisp Light Canvas */
+  --sidebar: #0b1329;
+  --sidebar-foreground: #f8fafc;
+  --sidebar-primary: #2563eb;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: rgba(59, 130, 246, 0.18);
+  --sidebar-accent-foreground: #93c5fd;
+  --sidebar-border: rgba(255, 255, 255, 0.08);
+  --sidebar-ring: rgba(59, 130, 246, 0.45);
+  --sidebar-gradient: #0b1329;
+  --panel-surface: #f8fafc;
+  --panel-field-surface: #ffffff;
+  --panel-field-addon-surface: #f1f5f9;
+}
+
+.dark .panel-app,
+[data-theme='dark'] .panel-app {
+  --sidebar: #0b1329;
+  --sidebar-foreground: #f8fafc;
+  --sidebar-primary: #3b82f6;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: rgba(59, 130, 246, 0.18);
+  --sidebar-accent-foreground: #93c5fd;
+  --sidebar-border: rgba(255, 255, 255, 0.08);
+  --sidebar-ring: rgba(59, 130, 246, 0.45);
+  --sidebar-gradient: #0b1329;
+  --panel-surface: #090d16;
+  --panel-field-surface: #1e293b;
+  --panel-field-addon-surface: #0f172a;
+}
+
+/* Active Nav Indicator */
+.panel-app [data-sidebar="menu-button"][data-active="true"] {
+  background: rgba(255, 255, 255, 0.08);
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.panel-app [data-sidebar="menu-button"][data-active="true"] svg {
+  color: #60a5fa;
+}
+
+.sidebar-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: #243044 transparent;
+}
+
+.sidebar-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+
+.sidebar-scroll::-webkit-scrollbar-track {
+  background: #0b1329;
+}
+
+.sidebar-scroll::-webkit-scrollbar-thumb {
+  background: #243044;
+  border-radius: 9999px;
+}
+
+.sidebar-scroll::-webkit-scrollbar-thumb:hover {
+  background: #334155;
+}
+
+/* Sidebar user card */
+.panel-sidebar-user {
+  background: linear-gradient(
+    160deg,
+    rgba(241, 245, 249, 0.9) 0%,
+    rgba(255, 255, 255, 0.95) 100%
+  );
+  border-color: var(--sidebar-border);
+}
+
+.dark .panel-sidebar-user,
+[data-theme='dark'] .panel-sidebar-user {
+  background: linear-gradient(160deg, rgba(30, 41, 59, 0.6) 0%, rgba(15, 23, 42, 0.8) 100%);
+  border-color: rgba(255, 255, 255, 0.08);
+}
+
+/* Login styling matching Shish Panel */
+.panel-login-grid {
+  background-image:
+    radial-gradient(circle at 20% 20%, rgba(255, 255, 255, 0.14), transparent 42%),
+    radial-gradient(circle at 80% 0%, rgba(255, 255, 255, 0.1), transparent 35%),
+    linear-gradient(145deg, #0f172a 0%, #1e3a8a 50%, #1d4ed8 100%);
+}
+
+.panel-login-brand {
+  background: linear-gradient(160deg, #090d16 0%, #1e3a8a 55%, #1e40af 100%);
+}
+
+.panel-login-mobile-header {
+  background: linear-gradient(145deg, #0f172a 0%, #1e3a8a 55%, #1d4ed8 100%);
+}
+
+.panel-login-card {
+  background: var(--card);
+}
+
+.panel-login .panel-login-card input {
+  background-color: var(--panel-field-surface);
+}
+
+/* Card and Stat Elevations */
+.panel-stat-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  box-shadow: none;
+}
+
+.dark .panel-stat-card {
+  background: #0f172a;
+  border-color: rgba(255, 255, 255, 0.08);
+  box-shadow: none;
+}
+
+.panel-stat-featured {
+  background: linear-gradient(145deg, #1e3a8a 0%, #2563eb 55%, #1d4ed8 100%);
+  box-shadow: none;
+}
+
+.panel-search {
+  background: rgba(255, 255, 255, 0.85);
+  box-shadow: inset 0 0 0 1px rgba(15, 23, 42, 0.08);
+}
+
+.dark .panel-search {
+  background: rgba(30, 41, 59, 0.85);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.08);
+}
+
+.panel-table-head {
+  background: linear-gradient(180deg, rgba(15, 23, 42, 0.02), transparent);
+}
+
+.dark .panel-table-head {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.04), transparent);
+}

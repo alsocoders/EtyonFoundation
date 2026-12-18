@@ -1,0 +1,7 @@
+Project: EtyonFoundation
+Date: 22/11/2026
+========================
+
+1. Resolved system build and display calculation issues across the platform header, dashboard summary views, and financial reports charts so the web application compiles cleanly and runs reliably.
+
+2. Completely cleared all old demo data, transactions, and staff accounts from the database, retaining only the single master administrator profile with unchanged login credentials, and renamed the administrator account to Etyon Foundation.
